@@ -5,4 +5,4 @@
 - src: https://github.com/lueschem/ansible-github_actions_runner.git
   version: a276a72b11ae5070ab8b69b02d87e5ce7930d9d3
 - src: https://github.com/lueschem/edi_installer.git
-  version: 1.2.0
+  version: 1.2.1
