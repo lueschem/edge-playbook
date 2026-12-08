@@ -1,3 +1,10 @@
+edge-playbook (1.6.7) resolute; urgency=medium
+
+  * Updated GitHub Actions setup.
+  * edi_installer: Include lxd installation fix.
+
+ -- Matthias Luescher <lueschem@gmail.com>  Tue, 08 Dec 2026 09:20:12 +0100
+
 edge-playbook (1.6.6) resolute; urgency=medium
 
   * edi_installer: Switched to new version 1.2.0.
